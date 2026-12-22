@@ -1,0 +1,7 @@
+{
+  "package_name": "B",
+  "repository": "test_repos/wide.txt",
+  "test_mode": true,
+  "output_file": "wide_from_b.png",
+  "max_depth": 4
+}

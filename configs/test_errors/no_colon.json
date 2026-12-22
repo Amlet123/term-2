@@ -1,0 +1,7 @@
+{
+  "package_name": "A",
+  "repository": "test_repos/invalid/no_colon.txt",
+  "test_mode": true,
+  "output_file": "x.png",
+  "max_depth": 3
+}

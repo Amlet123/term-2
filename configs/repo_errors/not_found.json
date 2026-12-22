@@ -1,0 +1,7 @@
+{
+  "package_name": "no-such-package-depviz-demo",
+  "repository": "https://registry.npmjs.org",
+  "test_mode": false,
+  "output_file": "graph.png",
+  "max_depth": 2
+}

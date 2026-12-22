@@ -1,0 +1,7 @@
+{
+  "package_name": "Bad Name!",
+  "repository": "ftp://registry.npmjs.org",
+  "test_mode": false,
+  "output_file": "graph.jpg",
+  "max_depth": 0
+}

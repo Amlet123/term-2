@@ -1,0 +1,7 @@
+{
+  "package_name": "Z",
+  "repository": "test_repos/simple.txt",
+  "test_mode": true,
+  "output_file": "missing_root.png",
+  "max_depth": 3
+}

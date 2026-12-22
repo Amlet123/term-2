@@ -1,0 +1,7 @@
+{
+  "package_name": "A",
+  "repository": "test_repos/chain.txt",
+  "test_mode": true,
+  "output_file": "chain_depth2.png",
+  "max_depth": 2
+}
