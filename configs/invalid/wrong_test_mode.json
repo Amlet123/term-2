@@ -1,0 +1,7 @@
+{
+  "package_name": "lodash",
+  "repository": "test_repos/missing.txt",
+  "test_mode": true,
+  "output_file": "no_such_dir/graph.png",
+  "max_depth": -2
+}
