@@ -1,0 +1,8 @@
+{
+  "package_name": "A",
+  "repository": "test_repos/cycle.txt",
+  "test_mode": true,
+  "output_file": "order_cycle.png",
+  "max_depth": 5,
+  "show_load_order": true
+}

@@ -1,0 +1,8 @@
+{
+  "package_name": "A",
+  "repository": "test_repos/missing_dependency.txt",
+  "test_mode": true,
+  "output_file": "order_missing.png",
+  "max_depth": 3,
+  "show_load_order": true
+}

@@ -1,0 +1,8 @@
+{
+  "package_name": "A",
+  "repository": "test_repos/simple.txt",
+  "test_mode": true,
+  "output_file": "order_simple.png",
+  "max_depth": 3,
+  "show_load_order": true
+}

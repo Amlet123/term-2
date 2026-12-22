@@ -1,0 +1,7 @@
+{
+  "package_name": "A",
+  "repository": "test_repos/revisit.txt",
+  "test_mode": true,
+  "output_file": "revisit.png",
+  "max_depth": 3
+}
