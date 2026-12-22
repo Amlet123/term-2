@@ -1,0 +1,7 @@
+{
+  "package_name": "lodash@4.17.21",
+  "repository": "https://registry.npmjs.org",
+  "test_mode": false,
+  "output_file": "lodash.png",
+  "max_depth": 2
+}

@@ -1,0 +1,7 @@
+{
+  "package_name": "lodash",
+  "repository": "https://registry.invalid",
+  "test_mode": false,
+  "output_file": "graph.png",
+  "max_depth": 2
+}

@@ -1,0 +1,8 @@
+{
+  "package_name": "express@4.21.2",
+  "repository": "https://registry.npmjs.org",
+  "test_mode": false,
+  "output_file": "order_express.png",
+  "max_depth": 100,
+  "show_load_order": true
+}

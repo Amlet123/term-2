@@ -1,0 +1,8 @@
+{
+  "package_name": "chalk@4.1.2",
+  "repository": "https://registry.npmjs.org",
+  "test_mode": false,
+  "output_file": "order_chalk.png",
+  "max_depth": 10,
+  "show_load_order": true
+}
